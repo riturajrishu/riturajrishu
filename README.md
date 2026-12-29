@@ -11,6 +11,8 @@
 
   <br/>
 
+  Web Developer · Tech Enthusiast · [YouTuber](https://www.youtube.com/@itsriturajrishu)
+
   <!-- Typing animation -->
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&repeat=true&width=620&height=40&lines=%F0%9F%9A%80+Building+digital+experiences+that+matter;%E2%9A%A1+Crafting+scalable+%26+elegant+solutions;%F0%9F%8E%AF+Engineering+the+future+of+the+web;%F0%9F%94%A5+Turning+ambitious+ideas+into+reality" alt="Typing SVG" />
 
@@ -59,6 +61,7 @@ fun_fact: "3x Champion at Tech Mind 🏆 | District Topper in KYP Exam 🎯"
 - 🎓 **B.Tech in CSE Graduate** (2022 – 2026) with **8.19 CGPA**
 - 🔭 Currently engineering **enterprise-level** full-stack applications & web solutions
 - 🧠 Deep diving into **AI/ML**, **RAG Systems** & **Generative AI**
+- 🎥 I started making educational videos on [**YouTube**](https://www.youtube.com/@itsriturajrishu) to share useful information in simple, clear language.
 - 🏆 **3x Consecutive Tech Mind Champion** (2024, 2025, 2026)
 - 💼 Former **Software Dev Intern** at **DeepSurge AI Tech** (Vision AI)
 - 🎯 **District Topper** in Kushal Yuva Program (KYP) Examination
@@ -310,9 +313,8 @@ Cinematic, personalized birthday celebration platform with real-time collaborati
 
   <!-- Stats Card + Streak Side by Side -->
   <a href="https://github.com/riturajrishu">
-    <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=riturajrishu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed&icon_color=06b6d4&text_color=c9d1d9&ring_color=7c3aed" />
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=riturajrishu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed&icon_color=06b6d4&text_color=c9d1d9&ring_color=7c3aed" />
   </a>
-  &nbsp;
   <a href="https://github.com/riturajrishu">
     <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=riturajrishu&theme=tokyonight&hide_border=true&background=0D1117&ring=7c3aed&fire=06b6d4&currStreakLabel=7c3aed&sideLabels=c9d1d9" />
   </a>
@@ -321,7 +323,7 @@ Cinematic, personalized birthday celebration platform with real-time collaborati
 
   <!-- Top Languages -->
   <a href="https://github.com/riturajrishu">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=riturajrishu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed&text_color=c9d1d9&langs_count=8" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=riturajrishu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed&text_color=c9d1d9&langs_count=8" />
   </a>
 
   <br/><br/>
@@ -360,6 +362,7 @@ Cinematic, personalized birthday celebration platform with real-time collaborati
   [![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://riturajrishu.onrender.com/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riturajrishu/)
   [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsriturajrishu@gmail.com)
+  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@itsriturajrishu)
   [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itsriturajrishu)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riturajrishu)
   [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916299313040?text=Hello!%20I%20visited%20your%20GitHub%20profile%20and%20I'd%20like%20to%20connect%20with%20you.)
